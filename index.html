@@ -7,57 +7,85 @@
 </head>
 <body>
     <header>
-        <h1>Welcome to Medicine Info Hub</h1>
-        <p>Your trusted source for basic information about common medicines.</p>
+        <h1>Medicine Info Hub</h1>
+        <p>Your trusted guide to everyday medicines and health tips.</p>
     </header>
 
     <nav>
         <a href="#about">About</a> |
         <a href="#medicines">Medicines</a> |
         <a href="#tips">Health Tips</a> |
+        <a href="#search">Search</a> |
         <a href="#contact">Contact</a>
     </nav>
 
     <main>
         <section id="about">
             <h2>About This Website</h2>
-            <p>This website is a basic informational hub for commonly used medicines, their uses, precautions, and general health tips. It is meant for educational purposes only and should not be considered a substitute for professional medical advice.</p>
+            <p>This site provides basic, easy-to-understand information about common medicines. It is not a replacement for medical consultation.</p>
         </section>
 
         <section id="medicines">
-            <h2>Popular Medicines</h2>
+            <h2>Common Medicines by Category</h2>
 
-            <h3>1. Paracetamol</h3>
-            <p><strong>Use:</strong> Pain reliever and fever reducer.</p>
-            <p><strong>Precautions:</strong> Do not exceed recommended dosage; may affect liver function in high doses.</p>
-
-            <h3>2. Ibuprofen</h3>
-            <p><strong>Use:</strong> Reduces inflammation, pain, and fever.</p>
-            <p><strong>Precautions:</strong> May cause stomach irritation; not recommended for people with ulcers.</p>
-
-            <h3>3. Cetirizine</h3>
-            <p><strong>Use:</strong> Allergy relief from sneezing, runny nose, and hives.</p>
-            <p><strong>Precautions:</strong> May cause drowsiness; avoid driving if affected.</p>
-        </section>
-
-        <section id="tips">
-            <h2>General Health Tips</h2>
+            <h3>Pain Relievers</h3>
             <ul>
-                <li>Always read the label before taking any medicine.</li>
-                <li>Consult a doctor before combining multiple medications.</li>
-                <li>Keep medicines out of reach of children.</li>
-                <li>Store medicines in a cool, dry place unless stated otherwise.</li>
+                <li><strong>Paracetamol</strong> – Reduces fever and mild pain.</li>
+                <li><strong>Ibuprofen</strong> – Treats pain and inflammation.</li>
+            </ul>
+
+            <h3>Allergy Medications</h3>
+            <ul>
+                <li><strong>Cetirizine</strong> – Relieves allergy symptoms.</li>
+                <li><strong>Loratadine</strong> – Non-drowsy antihistamine.</li>
+            </ul>
+
+            <h3>Cold & Flu</h3>
+            <ul>
+                <li><strong>Phenylephrine</strong> – Nasal decongestant.</li>
+                <li><strong>Dextromethorphan</strong> – Cough suppressant.</li>
             </ul>
         </section>
 
+        <section id="tips">
+            <h2>Health & Medicine Tips</h2>
+            <ul>
+                <li>Take medicines only as prescribed.</li>
+                <li>Check expiry dates before use.</li>
+                <li>Drink plenty of water when taking tablets.</li>
+                <li>Consult a pharmacist for OTC drugs.</li>
+            </ul>
+        </section>
+
+        <section id="search">
+            <h2>Search for a Medicine</h2>
+            <form>
+                <label for="med-search">Enter medicine name:</label><br>
+                <input type="text" id="med-search" name="med-search" placeholder="e.g., Paracetamol">
+                <button type="submit">Search</button>
+                <p><small>(Search function coming soon...)</small></p>
+            </form>
+        </section>
+
         <section id="contact">
-            <h2>Contact</h2>
-            <p>If you have any questions or suggestions, feel free to email us at: <strong>medinfo@example.com</strong></p>
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Your Name:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="email">Your Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
         </section>
     </main>
 
     <footer>
-        <p>© 2025 Medicine Info Hub. For educational use only.</p>
+        <p>© 2025 Medicine Info Hub. All rights reserved.</p>
     </footer>
 </body>
 </html>
